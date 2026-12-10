@@ -1,0 +1,6 @@
+{
+  "primitive_soil": "minecraft:packed_mud",
+  "acceptable_soils": [
+    "thornwood_like"
+  ]
+}

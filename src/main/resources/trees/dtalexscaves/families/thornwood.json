@@ -1,0 +1,17 @@
+{
+  "common_species": "dtalexscaves:thornwood",
+  "common_leaves": "dynamictrees:bare",
+  "primitive_log": "alexscaves:thornwood_log",
+  "generate_stripped_branch": true,
+  "max_branch_radius": 8,
+  "max_signal_depth": 64,
+  "primitive_stripped_log": "alexscaves:stripped_thornwood_log",
+  "texture_overrides": {
+    "branch": "alexscaves:block/thornwood/thornwood_log",
+    "branch_top": "alexscaves:block/thornwood/thornwood_log_top",
+    "stripped_branch": "alexscaves:block/thornwood/stripped_thornwood_log",
+    "stripped_branch_top": "alexscaves:block/thornwood/stripped_thornwood_log_top"
+  },
+  "stick": "alexscaves:thornwood_branch",
+  "generate_surface_root": true
+}

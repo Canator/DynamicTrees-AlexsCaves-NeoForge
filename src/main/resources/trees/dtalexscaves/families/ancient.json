@@ -1,0 +1,10 @@
+{
+  "common_species": "dtalexscaves:ancient",
+  "common_leaves": "dtalexscaves:ancient",
+  "primitive_log": "minecraft:jungle_log",
+  "generate_stripped_branch": true,
+  "max_branch_radius": 24,
+  "max_signal_depth": 64,
+  "primitive_stripped_log": "minecraft:stripped_jungle_log",
+  "generate_surface_root": true
+}

@@ -1,0 +1,101 @@
+plugins {
+    id 'java-library'
+    id 'maven-publish'
+    id 'net.neoforged.moddev' version '2.0.99'
+    id 'idea'
+}
+
+version = mod_version
+group = mod_group_id
+base { archivesName = mod_id }
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+repositories {
+    mavenCentral()
+    exclusiveContent {
+        forRepository { maven { name = 'Modrinth'; url = 'https://api.modrinth.com/maven' } }
+        filter { includeGroup 'maven.modrinth' }
+    }
+    maven { url = 'https://harleyoconnor.com/maven' }
+}
+neoForge {
+    version = neo_version
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+        data {
+            data()
+            programArguments.addAll '--mod', mod_id, '--all', '--output', file('src/generated/resources').absolutePath,
+                '--existing', file('src/main/resources').absolutePath,
+                '--existing-mod', 'dynamictrees', '--existing-mod', 'alexscaves'
+        }
+    }
+    mods { "${mod_id}" { sourceSet sourceSets.main } }
+}
+sourceSets.main.resources.srcDir 'src/generated/resources'
+dependencies {
+    implementation("com.dtteam.dynamictrees:dynamictrees-neoforge-${minecraft_version}:${dynamic_trees_version}") {
+        // DT's published development runtime lists optional tools and integrations.
+        // This addon only requires DT itself; NeoForge supplies the platform libraries.
+        transitive = false
+    }
+    // Exact public NeoForge ports; resolved by Gradle, never bundled.
+    implementation("maven.modrinth:kSsLSjEt:${alexs_caves_maven_version}") { transitive = false }
+    implementation("maven.modrinth:XjY0RcQj:${citadel_maven_version}") { transitive = false }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+// NeoForge addon metadata follows DynamicTrees-RegionsUnexplored 1.21.1.
+var generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    var replaceProperties = [
+        minecraft_version: minecraft_version,
+        minecraft_version_range: minecraft_version_range,
+        neo_version: neo_version,
+        neo_version_range: neo_version_range,
+        loader_version_range: loader_version_range,
+        mod_id: mod_id,
+        mod_name: mod_name,
+        mod_license: mod_license,
+        mod_version: mod_version,
+        mod_group_id: mod_group_id,
+        mod_authors: mod_authors,
+        mod_credits: mod_credits,
+        mod_description: mod_description,
+        mod_homepage: mod_homepage,
+        mod_issues: mod_issues,
+        dynamic_trees_version_range: dynamic_trees_version_range,
+        alexs_caves_version_range: alexs_caves_version_range,
+        citadel_version_range: citadel_version_range
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from 'src/main/templates'
+    into 'build/generated/sources/modMetadata'
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+tasks.named('jar', Jar) {
+    from('LICENSE')
+    from('NOTICE.md')
+    manifest.attributes('Implementation-Title': mod_name, 'Implementation-Version': project.version)
+}
+
+tasks.named('sourcesJar', Jar) {
+    from('LICENSE')
+    from('NOTICE.md')
+}
+tasks.register('verifyAddon', Exec) { dependsOn jar; commandLine 'node', '.github/scripts/verify.mjs' }
+tasks.named('check') { dependsOn 'verifyAddon' }
+publishing {
+    publications { register('mavenJava', MavenPublication) { from components.java } }
+    repositories { maven { url = layout.buildDirectory.dir('repo').get().asFile.toURI() } }
+}
+
+idea { module { downloadSources = true; downloadJavadoc = true } }

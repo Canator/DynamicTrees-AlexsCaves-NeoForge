@@ -1,0 +1,50 @@
+{
+  "type": "dtalexscaves:tree_star",
+  "block_registry_name": "dtalexscaves:tree_star_fruit",
+  "item_stack": "alexscaves:tree_star",
+  "max_age": 4,
+  "can_bone_meal": false,
+  "growth_chance": 0,
+  "block_shapes": [
+    {
+      "function": "fruit",
+      "parameters": {
+        "width": 15,
+        "height": 1,
+        "stem_length": 3
+      }
+    },
+    {
+      "function": "fruit",
+      "parameters": {
+        "width": 15,
+        "height": 1,
+        "stem_length": 3
+      }
+    },
+    {
+      "function": "fruit",
+      "parameters": {
+        "width": 15,
+        "height": 1,
+        "stem_length": 3
+      }
+    },
+    {
+      "function": "fruit",
+      "parameters": {
+        "width": 15,
+        "height": 1,
+        "stem_length": 3
+      }
+    },
+    {
+      "function": "fruit",
+      "parameters": {
+        "width": 15,
+        "height": 1,
+        "stem_length": 3
+      }
+    }
+  ]
+}

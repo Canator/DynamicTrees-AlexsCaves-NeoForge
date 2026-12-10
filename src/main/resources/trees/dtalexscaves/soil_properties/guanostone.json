@@ -1,0 +1,6 @@
+{
+  "primitive_soil": "alexscaves:guanostone",
+  "acceptable_soils": [
+    "thornwood_like"
+  ]
+}

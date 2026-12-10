@@ -1,0 +1,32 @@
+name: Build and verify
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build and verify resources
+        run: ./gradlew build --no-daemon
+      - name: Prepare upload folder
+        run: node .github/scripts/package-release.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dtalexscaves-neoforge-beta
+          path: dist/*/
+          if-no-files-found: error

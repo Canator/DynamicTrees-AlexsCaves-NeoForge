@@ -1,0 +1,7 @@
+{
+  "loader": "dtalexscaves:thornwood_root",
+  "textures": {
+    "bark": "alexscaves:block/thornwood/thornwood_log",
+    "spines": "alexscaves:block/thornwood/thornwood_log_spines"
+  }
+}

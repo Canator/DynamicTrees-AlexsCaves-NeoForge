@@ -1,0 +1,39 @@
+{
+  "blocks": {
+    "dynamictrees:ac_pewen_branch": "dtalexscaves:pewen_branch",
+    "dynamictrees:stripped_ac_pewen_branch": "dtalexscaves:stripped_pewen_branch",
+    "dynamictrees:ac_pewen_leaves": "dtalexscaves:pewen_leaves",
+    "dynamictrees:ac_pewen_sapling": "dtalexscaves:pewen_sapling",
+    "dynamictrees:ac_ancient_branch": "dtalexscaves:ancient_branch",
+    "dynamictrees:stripped_ac_ancient_branch": "dtalexscaves:stripped_ancient_branch",
+    "dynamictrees:ac_ancient_leaves": "dtalexscaves:ancient_leaves",
+    "dynamictrees:ac_ancient_sapling": "dtalexscaves:ancient_sapling",
+    "dynamictrees:ac_thornwood_branch": "dtalexscaves:thornwood_branch",
+    "dynamictrees:stripped_ac_thornwood_branch": "dtalexscaves:stripped_thornwood_branch",
+    "dynamictrees:ac_thornwood_sapling": "dtalexscaves:thornwood_sapling",
+    "dynamictrees:ac_mega_ancient_sapling": "dtalexscaves:mega_ancient_sapling",
+    "dynamictrees:ac_mega_ancient_leaves": "dtalexscaves:mega_ancient_leaves",
+    "dynamictrees:ac_ancient_root": "dtalexscaves:ancient_root",
+    "dynamictrees:ac_thornwood_root": "dtalexscaves:thornwood_root",
+    "dynamictrees:ac_tree_star_fruit": "dtalexscaves:tree_star_fruit"
+  },
+  "items": {
+    "dynamictrees:ac_pewen_branch": "dtalexscaves:pewen_branch",
+    "dynamictrees:ac_pewen_seed": "dtalexscaves:pewen_seed",
+    "dynamictrees:ac_ancient_branch": "dtalexscaves:ancient_branch",
+    "dynamictrees:ac_ancient_seed": "dtalexscaves:ancient_seed",
+    "dynamictrees:ac_thornwood_branch": "dtalexscaves:thornwood_branch",
+    "dynamictrees:ac_thornwood_seed": "dtalexscaves:thornwood_seed",
+    "dynamictrees:ac_mega_ancient_seed": "dtalexscaves:mega_ancient_seed"
+  },
+  "species": {
+    "dynamictrees:ac_pewen": "dtalexscaves:pewen",
+    "dynamictrees:ac_ancient": "dtalexscaves:ancient",
+    "dynamictrees:ac_thornwood": "dtalexscaves:thornwood",
+    "dynamictrees:ac_mega_ancient": "dtalexscaves:mega_ancient",
+    "dynamictrees:ac_ancient_world_ancient_tree": "dtalexscaves:worldgen/ancient",
+    "dynamictrees:ac_ancient_world_giant_ancient_tree": "dtalexscaves:worldgen/mega_ancient",
+    "dynamictrees:ac_pewen_world_pewen_tree": "dtalexscaves:worldgen/pewen",
+    "dynamictrees:ac_thornwood_world_thornwood_tree": "dtalexscaves:worldgen/thornwood"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "primitive_soil": "alexscaves:coprolith",
+  "acceptable_soils": [
+    "thornwood_like"
+  ]
+}

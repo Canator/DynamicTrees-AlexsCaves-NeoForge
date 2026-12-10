@@ -1,0 +1,404 @@
+{
+  "variants": {
+    "age=0,facing=up": [
+      {
+        "model": "alexscaves:block/tree_star"
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped"
+      },
+      {
+        "model": "alexscaves:block/tree_star",
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "y": 90
+      }
+    ],
+    "age=0,facing=down": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 180
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 180
+      },
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 180,
+        "y": 90
+      }
+    ],
+    "age=0,facing=east": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 90,
+        "y": 90
+      }
+    ],
+    "age=0,facing=north": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 90
+      }
+    ],
+    "age=0,facing=south": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 270
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 270
+      }
+    ],
+    "age=0,facing=west": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 90,
+        "y": 270
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 90,
+        "y": 270
+      }
+    ],
+    "age=1,facing=up": [
+      {
+        "model": "alexscaves:block/tree_star"
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped"
+      },
+      {
+        "model": "alexscaves:block/tree_star",
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "y": 90
+      }
+    ],
+    "age=1,facing=down": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 180
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 180
+      },
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 180,
+        "y": 90
+      }
+    ],
+    "age=1,facing=east": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 90,
+        "y": 90
+      }
+    ],
+    "age=1,facing=north": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 90
+      }
+    ],
+    "age=1,facing=south": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 270
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 270
+      }
+    ],
+    "age=1,facing=west": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 90,
+        "y": 270
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 90,
+        "y": 270
+      }
+    ],
+    "age=2,facing=up": [
+      {
+        "model": "alexscaves:block/tree_star"
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped"
+      },
+      {
+        "model": "alexscaves:block/tree_star",
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "y": 90
+      }
+    ],
+    "age=2,facing=down": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 180
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 180
+      },
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 180,
+        "y": 90
+      }
+    ],
+    "age=2,facing=east": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 90,
+        "y": 90
+      }
+    ],
+    "age=2,facing=north": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 90
+      }
+    ],
+    "age=2,facing=south": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 270
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 270
+      }
+    ],
+    "age=2,facing=west": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 90,
+        "y": 270
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 90,
+        "y": 270
+      }
+    ],
+    "age=3,facing=up": [
+      {
+        "model": "alexscaves:block/tree_star"
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped"
+      },
+      {
+        "model": "alexscaves:block/tree_star",
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "y": 90
+      }
+    ],
+    "age=3,facing=down": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 180
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 180
+      },
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 180,
+        "y": 90
+      }
+    ],
+    "age=3,facing=east": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 90,
+        "y": 90
+      }
+    ],
+    "age=3,facing=north": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 90
+      }
+    ],
+    "age=3,facing=south": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 270
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 270
+      }
+    ],
+    "age=3,facing=west": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 90,
+        "y": 270
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 90,
+        "y": 270
+      }
+    ],
+    "age=4,facing=up": [
+      {
+        "model": "alexscaves:block/tree_star"
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped"
+      },
+      {
+        "model": "alexscaves:block/tree_star",
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "y": 90
+      }
+    ],
+    "age=4,facing=down": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 180
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 180
+      },
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 180,
+        "y": 90
+      }
+    ],
+    "age=4,facing=east": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 90,
+        "y": 90
+      }
+    ],
+    "age=4,facing=north": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 90
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 90
+      }
+    ],
+    "age=4,facing=south": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 270
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 270
+      }
+    ],
+    "age=4,facing=west": [
+      {
+        "model": "alexscaves:block/tree_star",
+        "x": 90,
+        "y": 270
+      },
+      {
+        "model": "alexscaves:block/tree_star_flipped",
+        "x": 90,
+        "y": 270
+      }
+    ]
+  }
+}

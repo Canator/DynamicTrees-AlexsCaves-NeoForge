@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.268",
+  "dynamic_trees": {
+    "version": "1.7.2",
+    "maven": "com.dtteam.dynamictrees:dynamictrees-neoforge-1.21.1:1.7.2",
+    "modrinth_project": "vdjF5PL5",
+    "modrinth_version": "G4uJ0UA0",
+    "curseforge_project": 252818
+  },
+  "downloads": [
+    {
+      "mod_id": "alexscaves",
+      "version": "2.0.10",
+      "filename": "alexscaves-2.0.10.jar",
+      "url": "https://cdn.modrinth.com/data/kSsLSjEt/versions/pC1MYhqR/alexscaves-2.0.10.jar",
+      "sha512": "5d933f9276ecc721ea67585e56149cbc9450c0036fc6f8a6fbed041d48ebfb8c286cd762477ef63efc2c0a186d0c5598a853002c9524c229d7f55ddee5d21651",
+      "modrinth_project": "kSsLSjEt",
+      "modrinth_version": "pC1MYhqR",
+      "curseforge_project": 1420348,
+      "curseforge_file": 7981977,
+      "maven": "maven.modrinth:kSsLSjEt:pC1MYhqR"
+    },
+    {
+      "mod_id": "citadel",
+      "version": "2.7.6",
+      "filename": "citadel-1.21.1-2.7.6.jar",
+      "url": "https://cdn.modrinth.com/data/XjY0RcQj/versions/mIylVpkN/citadel-1.21.1-2.7.6.jar",
+      "sha512": "81fd425d8910da30d9ce130213e518ed3acf6d6b63c98396668126e17f99f4d8e17348de7f6147ed3639ca59a3d3d79e1f0d78937972732fda04b7ac8a886547",
+      "modrinth_project": "XjY0RcQj",
+      "modrinth_version": "mIylVpkN",
+      "curseforge_project": 1415723,
+      "maven": "maven.modrinth:XjY0RcQj:mIylVpkN"
+    }
+  ],
+  "resolution": "Gradle Maven dependencies; hashes document the tested artifacts"
+}

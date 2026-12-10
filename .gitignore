@@ -1,0 +1,11 @@
+.gradle/
+build/
+dist/
+run/
+run-server/
+.idea/
+*.iml
+/libs/
+.env
+.env.*
+src/generated/resources/.cache/

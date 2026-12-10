@@ -1,0 +1,19 @@
+{
+  "type": "dtalexscaves:hanging_thornwood",
+  "family": "dtalexscaves:thornwood",
+  "leaves_properties": "dynamictrees:bare",
+  "growth_logic_kit": "dtalexscaves:thornwood",
+  "tapering": 0.3,
+  "signal_energy": 10,
+  "lowest_branch_height": 2,
+  "up_probability": 18,
+  "growth_rate": 0.2,
+  "soil_longevity": 5,
+  "does_rot": false,
+  "perfect_biomes": { "name": "alexscaves:forlorn_hollows" },
+  "preferred_climate": "none",
+  "climate_tolerance": 1,
+  "generate_seed": false,
+  "generate_sapling": false,
+  "seed": "dtalexscaves:thornwood_seed"
+}

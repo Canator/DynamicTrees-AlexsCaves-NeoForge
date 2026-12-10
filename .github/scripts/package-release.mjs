@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+const props=Object.fromEntries(fs.readFileSync('gradle.properties','utf8').trim().split(/\r?\n/).filter(s=>s.includes('=')).map(s=>[s.slice(0,s.indexOf('=')),s.slice(s.indexOf('=')+1)]));
+const stem=props.mod_id+'-'+props.mod_version;
+const report=JSON.parse(fs.readFileSync('build/verification.json'));
+const hash=f=>crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex');
+if(!report.passed||report.jar_sha256!==hash('build/libs/'+stem+'.jar'))throw Error('Build verification required');
+const dest='dist/'+stem;fs.mkdirSync(dest,{recursive:true});
+const files=[stem+'.jar',stem+'-sources.jar'];
+for(const f of files)fs.copyFileSync('build/libs/'+f,dest+'/'+f);
+fs.writeFileSync(dest+'/SHA256SUMS.txt',files.map(f=>hash(dest+'/'+f)+'  '+f).join('\n')+'\n');
+console.log('Packaged '+stem);

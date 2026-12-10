@@ -1,0 +1,18 @@
+{
+  "common_species": "dtalexscaves:pewen",
+  "common_leaves": "dtalexscaves:pewen",
+  "primitive_log": "alexscaves:pewen_log",
+  "generate_stripped_branch": true,
+  "max_branch_radius": 8,
+  "max_signal_depth": 64,
+  "type": "palm",
+  "primitive_stripped_log": "alexscaves:stripped_pewen_log",
+  "primary_thickness": 3,
+  "secondary_thickness": 4,
+  "texture_overrides": {
+    "branch": "alexscaves:block/pewen/pewen_log",
+    "branch_top": "alexscaves:block/pewen/pewen_log_top",
+    "stripped_branch": "alexscaves:block/pewen/stripped_pewen_log",
+    "stripped_branch_top": "alexscaves:block/pewen/stripped_pewen_log_top"
+  }
+}

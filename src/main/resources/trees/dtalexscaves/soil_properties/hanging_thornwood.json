@@ -1,0 +1,6 @@
+{
+  "type": "dtalexscaves:hanging",
+  "primitive_soil": "alexscaves:thornwood_wood",
+  "block_properties": { "strength": 3.0, "sound": "wood" },
+  "model_overrides": { "soil_block": "alexscaves:block/thornwood_wood" }
+}
